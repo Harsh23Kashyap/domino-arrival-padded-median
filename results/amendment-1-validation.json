@@ -1,0 +1,136 @@
+{
+ "validator": "validate/validate_extension.py",
+ "inputs": {
+  "results/extension/australiaeast-eastasia.json": "a11fbdae1f30ae2e8d90beeb286682455262512c1231e045c4229dbcd22d1aed",
+  "results/extension/australiaeast-eastus2.json": "aaa7b311f622c40699ae420e3c4c455e6592a2d0e91c63ee23232b98ec910c82",
+  "results/extension/australiaeast-francecentral.json": "9e080ca9feb38d67014e63378dd18a1bb360a1864a219dcad75dc1faa972acb8",
+  "results/extension/australiaeast-southeastasia.json": "dc94ccad59ae4f70152cee04561ca497917b056c6df98ae81c31fa2707c13519",
+  "results/extension/australiaeast-westus2.json": "a516ac5f68e6c5837164c067da2c051fe719da9cd008715da11b6bbc8e71dfed",
+  "results/extension/eastasia-australiaeast.json": "a69ce879ef2b7627e78dbd45664c1bd719805eb99aea9fb8ebcf5d2da2d3699b",
+  "results/extension/eastasia-eastus2.json": "405328d13e85acd214d5f5bf90ebf672bbe617f6b1d616e7768974abe8b8dec8",
+  "results/extension/eastasia-francecentral.json": "517e7ad251df30121700810c29cdc07f3697a9a12aa2715528e89f22cb9ecb93",
+  "results/extension/eastasia-southeastasia.json": "8b96700145bafb2c9bb5e6493ae0610fd250ba7603958699af2c465db9a81f14",
+  "results/extension/eastasia-westus2.json": "8b8731f13bd51067c59c85657bff068a46574671773ea9754fa145f619a477aa",
+  "results/extension/eastus2-australiaeast.json": "742ab30a28052251778f6cbb0167b4f607eb3b804cae8e1642567fc77692120b",
+  "results/extension/eastus2-eastasia.json": "098d50267d1059a23180b6fe1fd5bb09cee5ba7d63baca30317196b40a62ea4e",
+  "results/extension/eastus2-francecentral.json": "2997d509c5d83b62005c561dd84a6ce9835dff84e0c677d7dada7acdeff87a5b",
+  "results/extension/eastus2-southeastasia.json": "59407f5d2c6c5412b67368df3f5c79d9633eae916f4ce68dd1646a045ae07655",
+  "results/extension/eastus2-westus2.json": "0b66a5a79df2a2fd2f700e3fae1aa18da2e395ecdba3b123393c7740618f6cc1",
+  "results/extension/francecentral-australiaeast.json": "e9dd3bd6d478121722ca4308a9a4ecab62b73415d01fa55bae125c80adf0c9fa",
+  "results/extension/francecentral-eastasia.json": "4dd1e762bda8f61d5275b0c2fbe29c4e0e426926b5c177d17d96a6e0e62b7cab",
+  "results/extension/francecentral-eastus2.json": "a078bb4c9e8712d854560290b33bc8b462f0c47a4678cd29b84681d7b82996a6",
+  "results/extension/francecentral-southeastasia.json": "ba283464af83c11c29313251047fda2fe16b81059babc84a263d7f9cf7ab3360",
+  "results/extension/francecentral-westus2.json": "cdb3c3fd41812468cedb5c2316fc1c1e0743c47861d415d90a4577777d13bb3c",
+  "results/extension/southeastasia-australiaeast.json": "82cda92443c789a819f791958d5ffe214bca916ca8c59b2bb6fbc23e81b5897b",
+  "results/extension/southeastasia-eastasia.json": "efe4f191a519a61fd9bcc53ae4aae0b20332c94d132fb7ce729b91d194808f27",
+  "results/extension/southeastasia-eastus2.json": "11e0ce58bbdd6398d76d7c4b3a9ff64231e46b636e6e5bba2cd2e19fcae1756b",
+  "results/extension/southeastasia-francecentral.json": "b685478cc9e85718b18b1982f6d6fb12087ecd4ba9b2a790a5d3f69df19814c5",
+  "results/extension/southeastasia-westus2.json": "eb6368ad2419349e345e242573416a5921da85d0f192e6aacfe3d0bee6afaa2e",
+  "results/extension/summary.json": "3b53cbfb127016d42a991e8e2e3572279e74378b8aed0821b5c5c9710c9d2e14",
+  "results/extension/westus2-australiaeast.json": "90234123c51f077c60485efbc67d65b80adf1d019a60273e7d80667a63be0f21",
+  "results/extension/westus2-eastasia.json": "1c2f9a77f7d96eb0baf48d36fbd9b5765e8687dcdf111dbc7294197873e54b0e",
+  "results/extension/westus2-eastus2.json": "def6c84b1fc32a4068369dc8da20c613f5b5c5d907701833fa1f219c23374121",
+  "results/extension/westus2-francecentral.json": "2dd2d3af695a1c404df60789204303d6401815c5048cd2a20035bf95a664ecf7",
+  "results/extension/westus2-southeastasia.json": "768b7669f90a6854a21ceefcac1d50bef1f63a00697d25deede35ab55f754b94",
+  "results/extension/progress.jsonl": "01f3427c32f18e99aeca962f0988db7d130f7645da41e8b0c1b595a74d83aaf9"
+ },
+ "cohort_manifest": "../cache/datasets/domino-azure-globe/cohort/manifest.json",
+ "scope": "30 of 30 ordered pairs recomputed from raw hour 1 and hour 2 files",
+ "passed": true,
+ "checks": [
+  {
+   "name": "cohort file sha256 matches manifest",
+   "ok": true,
+   "detail": "60 of 60 files match"
+  },
+  {
+   "name": "progress.jsonl lists each pair once",
+   "ok": true,
+   "detail": "30 lines, 30 unique"
+  },
+  {
+   "name": "split: hour 1 calibration strictly before hour 2 evaluation, each under 1 h, at least 300,000 probes",
+   "ok": true,
+   "detail": "30 of 30 pairs"
+  },
+  {
+   "name": "note: out-of-order send times in raw files (window uses send time, so order does not change predictions)",
+   "ok": true,
+   "detail": "1846 of 21318949 rows follow a later send time"
+  },
+  {
+   "name": "pair membership equals 30 ordered pairs of 6 datacenters",
+   "ok": true,
+   "detail": "30 records, 30 expected"
+  },
+  {
+   "name": "probe counts (eval probes, on time, late) match raw recomputation exactly",
+   "ok": true,
+   "detail": "all match"
+  },
+  {
+   "name": "fitted pad (integer ns) matches independent fit on calibration hour",
+   "ok": true,
+   "detail": "all match"
+  },
+  {
+   "name": "rates, hold times, P99 lateness, differences, mechanism split match recomputation",
+   "ok": true,
+   "detail": "all match"
+  },
+  {
+   "name": "identities: on time + late = probes, rate = late/probes, diff = B minus A",
+   "ok": true,
+   "detail": "all hold"
+  },
+  {
+   "name": "summary.json counts recomputed from per-pair records",
+   "ok": true,
+   "detail": "all match"
+  },
+  {
+   "name": "summary.json counts recomputed from raw data",
+   "ok": true,
+   "detail": "all match"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap the results of two pairs",
+   "rejected": true
+  },
+  {
+   "name": "score change: one more late probe for B on one pair",
+   "rejected": true
+  },
+  {
+   "name": "score change: late-rate difference lowered by 0.01 point",
+   "rejected": true
+  },
+  {
+   "name": "membership change: drop one pair",
+   "rejected": true
+  },
+  {
+   "name": "label flip: swap A and B on one pair",
+   "rejected": true
+  },
+  {
+   "name": "summary count change: wins plus one",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 27,
+  "primary_endpoint_definition": "pairs with B minus A late rate below minus 1 point on the evaluation hour",
+  "pairs": 30,
+  "threshold_pairs": 21,
+  "wins_below_minus1": 27,
+  "losses_above_plus1": 0,
+  "ties_within_1": 3,
+  "late_diff_median_pct": -1.6898065460329306,
+  "wait_diff_median_ms": 0.0007187316933032761,
+  "sign_test_p_two_sided": 1.862645149230957e-09,
+  "pairs_wait_within_0p05ms": 28
+ }
+}

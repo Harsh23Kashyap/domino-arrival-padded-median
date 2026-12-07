@@ -1,0 +1,27 @@
+{
+ "pair": "francecentral-southeastasia",
+ "pad_ms": 0.26119,
+ "eval_probes": 355825,
+ "A_p95": {
+  "ontime_n": 337532,
+  "late_n": 18293,
+  "late_rate_pct": 5.141,
+  "ontime_mean_slack_ms": 0.2867,
+  "mean_wait_ms": 0.2719,
+  "late_p99_ms": 5.9808,
+  "late_median_ms": 0.1185
+ },
+ "B_p50pad": {
+  "ontime_n": 344530,
+  "late_n": 11295,
+  "late_rate_pct": 3.1743,
+  "ontime_mean_slack_ms": 0.2543,
+  "mean_wait_ms": 0.2462,
+  "late_p99_ms": 6.6648,
+  "late_median_ms": 0.4029
+ },
+ "late_diff_pct": -1.9666971123445522,
+ "wait_diff_ms": -0.025724673915548394,
+ "mechanism_low_spread_diff_pct": -3.904045683966772,
+ "mechanism_high_spread_diff_pct": -0.029228754349182484
+}

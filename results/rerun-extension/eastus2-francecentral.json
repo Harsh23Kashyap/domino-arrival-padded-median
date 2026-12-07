@@ -1,0 +1,27 @@
+{
+ "pair": "eastus2-francecentral",
+ "pad_ms": 0.229114,
+ "eval_probes": 355231,
+ "A_p95": {
+  "ontime_n": 335980,
+  "late_n": 19251,
+  "late_rate_pct": 5.4193,
+  "ontime_mean_slack_ms": 0.2218,
+  "mean_wait_ms": 0.2098,
+  "late_p99_ms": 5.0621,
+  "late_median_ms": 0.0851
+ },
+ "B_p50pad": {
+  "ontime_n": 340792,
+  "late_n": 14439,
+  "late_rate_pct": 4.0647,
+  "ontime_mean_slack_ms": 0.222,
+  "mean_wait_ms": 0.213,
+  "late_p99_ms": 5.7623,
+  "late_median_ms": 0.1133
+ },
+ "late_diff_pct": -1.3546115063156083,
+ "wait_diff_ms": 0.0031845861425382318,
+ "mechanism_low_spread_diff_pct": -3.3730069363120445,
+ "mechanism_high_spread_diff_pct": 0.6637952875601725
+}

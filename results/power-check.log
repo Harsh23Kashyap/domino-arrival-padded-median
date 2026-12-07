@@ -1,0 +1,101 @@
+baseline-rerun 0 6.352
+{
+ "slice": "westus2-francecentral.hour1.txt",
+ "slice_sha256": "37a35d8c3ed4ebf09707186869194671f706eef26242c47e998c89505723510d",
+ "probes": 356259,
+ "p": 95.0,
+ "window_ms": 1000,
+ "methods": {
+  "offset": {
+   "ontime_n": 335285,
+   "late_n": 20960,
+   "late_rate_pct": 5.8836,
+   "ontime_mean_slack_ms": 0.2042,
+   "mean_wait_ms": 0.1922,
+   "late_p99_ms": 4.2859,
+   "late_median_ms": 0.0648,
+   "seconds": 2.88
+  },
+  "halfrtt": {
+   "ontime_n": 273867,
+   "late_n": 82378,
+   "late_rate_pct": 23.124,
+   "ontime_mean_slack_ms": 7.8959,
+   "mean_wait_ms": 6.0701,
+   "late_p99_ms": 0.952,
+   "late_median_ms": 0.3682,
+   "seconds": 3.01
+  }
+ }
+}
+
+
+power-check 0 6.628
+{
+ "slice_sha256": "37a35d8c3ed4ebf09707186869194671f706eef26242c47e998c89505723510d",
+ "probes_predicted": 356245,
+ "ordering_late_rate_pct": {
+  "p50": 50.7687,
+  "p95": 5.8836
+ },
+ "pad_ms_matched_on_blocks_0_2": 0.2312,
+ "blocks": [
+  {
+   "block": 0,
+   "probes": 59382,
+   "late_p95_pct": 6.1803,
+   "late_p50pad_pct": 3.5347,
+   "wait_p95_ms": 0.2658,
+   "wait_p50pad_ms": 0.2041
+  },
+  {
+   "block": 1,
+   "probes": 59372,
+   "late_p95_pct": 5.794,
+   "late_p50pad_pct": 3.5,
+   "wait_p95_ms": 0.1892,
+   "wait_p50pad_ms": 0.2087
+  },
+  {
+   "block": 2,
+   "probes": 59350,
+   "late_p95_pct": 5.9427,
+   "late_p50pad_pct": 2.8997,
+   "wait_p95_ms": 0.1751,
+   "wait_p50pad_ms": 0.2173
+  },
+  {
+   "block": 3,
+   "probes": 59378,
+   "late_p95_pct": 5.4902,
+   "late_p50pad_pct": 2.8495,
+   "wait_p95_ms": 0.1836,
+   "wait_p50pad_ms": 0.2205
+  },
+  {
+   "block": 4,
+   "probes": 59385,
+   "late_p95_pct": 6.1632,
+   "late_p50pad_pct": 3.1203,
+   "wait_p95_ms": 0.1667,
+   "wait_p50pad_ms": 0.2067
+  },
+  {
+   "block": 5,
+   "probes": 59378,
+   "late_p95_pct": 5.7311,
+   "late_p50pad_pct": 2.8765,
+   "wait_p95_ms": 0.1727,
+   "wait_p50pad_ms": 0.2108
+  }
+ ],
+ "eval_blocks_3_5_mean_diff_pct": -2.8461,
+ "eval_blocks_sd_diff_pct": 0.2012,
+ "spread_p95_minus_p50_ms": {
+  "median": 0.1796,
+  "p90": 0.2588,
+  "cv": 4.4957
+ }
+}
+
+

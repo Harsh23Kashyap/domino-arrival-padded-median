@@ -1,0 +1,27 @@
+{
+ "pair": "francecentral-eastasia",
+ "pad_ms": 0.254766,
+ "eval_probes": 355821,
+ "A_p95": {
+  "ontime_n": 337734,
+  "late_n": 18087,
+  "late_rate_pct": 5.0832,
+  "ontime_mean_slack_ms": 0.2597,
+  "mean_wait_ms": 0.2465,
+  "late_p99_ms": 4.8151,
+  "late_median_ms": 0.131
+ },
+ "B_p50pad": {
+  "ontime_n": 342921,
+  "late_n": 12900,
+  "late_rate_pct": 3.6254,
+  "ontime_mean_slack_ms": 0.2471,
+  "mean_wait_ms": 0.2382,
+  "late_p99_ms": 5.1929,
+  "late_median_ms": 0.2655
+ },
+ "late_diff_pct": -1.4577554444510028,
+ "wait_diff_ms": -0.008300088013355038,
+ "mechanism_low_spread_diff_pct": -3.36164209556034,
+ "mechanism_high_spread_diff_pct": 0.4463131386943373
+}

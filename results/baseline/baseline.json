@@ -1,0 +1,27 @@
+{
+ "slice": "westus2-francecentral.hour1.txt",
+ "slice_sha256": "37a35d8c3ed4ebf09707186869194671f706eef26242c47e998c89505723510d",
+ "probes": 356259,
+ "p": 95.0,
+ "window_ms": 1000,
+ "methods": {
+  "offset": {
+   "ontime_n": 335285,
+   "late_n": 20960,
+   "late_rate_pct": 5.8836,
+   "ontime_mean_slack_ms": 0.2042,
+   "late_p99_ms": 4.2859,
+   "late_median_ms": 0.0648,
+   "seconds": 2.9
+  },
+  "halfrtt": {
+   "ontime_n": 273867,
+   "late_n": 82378,
+   "late_rate_pct": 23.124,
+   "ontime_mean_slack_ms": 7.8959,
+   "late_p99_ms": 0.952,
+   "late_median_ms": 0.3682,
+   "seconds": 2.91
+  }
+ }
+}

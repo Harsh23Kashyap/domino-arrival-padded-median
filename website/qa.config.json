@@ -1,0 +1,16 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["domino-arrival-prefs"],
+  "colorSchemes": ["light", "dark"],
+  "steps": [
+    {"name": "select a pair", "actions": [{"select": ["#pair", "southeastasia-eastasia"]}], "expect": [{"text": ["#readout", "southeastasia to eastasia: within 1 point"]}, {"count": ["#chart .sel", 1]}]},
+    {"name": "compare with a second pair", "actions": [{"select": ["#compare", "westus2-francecentral"]}], "expect": [{"text": ["#evidence caption", "against westus2 to francecentral"]}]},
+    {"name": "open methods and limits", "actions": [{"click": "details summary"}], "expect": [{"visible": "details[open] p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 8
+}

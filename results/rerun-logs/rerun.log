@@ -1,0 +1,14 @@
+{
+ "pairs": 30,
+ "excluded": [],
+ "threshold_pairs": 21,
+ "late_diff_median_pct": -1.6898065460329301,
+ "wait_diff_median_ms": 0.0007187316933032852,
+ "wins_below_minus1": 27,
+ "losses_above_plus1": 0,
+ "ties_within_1": 3,
+ "sign_test_p_two_sided": 1.862645149230957e-09,
+ "pairs_wait_within_0p05ms": 28
+}
+returncode=0 timed_out=False seconds=366.145
+exit=0

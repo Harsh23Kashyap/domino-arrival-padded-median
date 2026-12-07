@@ -1,0 +1,969 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "B's late rate was lower than A's by more than 1 point on 27 of 30 pairs, with no pair higher by more than 1 point and 3 of 30 within 1 point.",
+   "display_values": [
+    "27",
+    "30",
+    "1",
+    "0",
+    "3"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "All 30 of 30 differences were negative; two-sided sign test p = 1.9e-9.",
+   "display_values": [
+    "30",
+    "1.9e-9"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Median difference, B minus A: minus 1.69 points (range minus 3.12 to minus 0.38).",
+   "display_values": [
+    "1.69",
+    "3.12",
+    "0.38"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Late rate per pair: A 5.05% to 6.28% (median 5.42%), B 2.76% to 4.92% (median 3.86%).",
+   "display_values": [
+    "5.05%",
+    "6.28%",
+    "5.42%",
+    "2.76%",
+    "4.92%",
+    "3.86%"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "A's on-time rate on the evaluation hour was 93.72% to 94.95% across the 30 pairs, against 93.86% to 94.86% reported over 24 hours; 5 of 30 fall just outside that range.",
+   "display_values": [
+    "93.72%",
+    "94.95%",
+    "30",
+    "93.86%",
+    "94.86%",
+    "24",
+    "5"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "B's mean hold time was within 0.05 ms of A's on 28 of 30 pairs (at least 21 required).",
+   "display_values": [
+    "0.05",
+    "28",
+    "30",
+    "21"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "The fitted pad was 0.20 ms to 0.31 ms (median 0.24 ms).",
+   "display_values": [
+    "0.20",
+    "0.31",
+    "0.24"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "In low-spread windows B's late rate was lower by a median of 3.63 points; in high-spread windows it was higher by a median of 0.37 points and worse on 24 of 30 pairs.",
+   "display_values": [
+    "3.63",
+    "0.37",
+    "24",
+    "30"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "P99 lateness of late arrivals was higher for B than for A on 30 of 30 pairs (median 5.81 ms against 5.27 ms).",
+   "display_values": [
+    "99",
+    "30",
+    "5.81",
+    "5.27"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "An independent validator recomputed 30 of 30 pairs from raw files, matched 60 of 60 file hashes and rejected 6 of 6 planted corruptions.",
+   "display_values": [
+    "30",
+    "60",
+    "6"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "A clean rerun matched the first run on 32 field paths over 30 pair files plus the summary, with 0 differences.",
+   "display_values": [
+    "32",
+    "30",
+    "0"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "The offset predictor reproduced on one hour of westus2 to francecentral: 94.12% on time and P99 4.29 ms against 4.36 ms reported.",
+   "display_values": [
+    "94.12%",
+    "99",
+    "4.29",
+    "4.36"
+   ]
+  },
+  {
+   "id": "C13",
+   "text": "The half-RTT P99 on the same hour was 0.95 ms against 4.89 ms reported, a difference in setup (one hour against 24 hours) that we did not explain.",
+   "display_values": [
+    "99",
+    "0.95",
+    "4.89",
+    "24"
+   ]
+  },
+  {
+   "id": "C14",
+   "text": "Evaluation used 30 ordered pairs, one calibration hour and one evaluation hour each, 10,657,864 evaluation probes in total.",
+   "display_values": [
+    "30",
+    "10,657,864"
+   ]
+  }
+ ],
+ "summary": {
+  "pairs": 30,
+  "excluded": [],
+  "threshold_pairs": 21,
+  "late_diff_median_pct": -1.6898065460329301,
+  "wait_diff_median_ms": 0.0007187316933032852,
+  "wins_below_minus1": 27,
+  "losses_above_plus1": 0,
+  "ties_within_1": 3,
+  "sign_test_p_two_sided": 1.862645149230957e-09,
+  "pairs_wait_within_0p05ms": 28
+ },
+ "pairs": [
+  {
+   "pair": "australiaeast-eastasia",
+   "source": "results/extension/australiaeast-eastasia.json",
+   "source_sha256": "a11fbdae1f30ae2e8d90beeb286682455262512c1231e045c4229dbcd22d1aed",
+   "pad_ms": 0.234705,
+   "eval_probes": 355275,
+   "A": {
+    "late_rate_pct": 5.1768,
+    "mean_wait_ms": 0.2332,
+    "late_p99_ms": 4.879,
+    "late_median_ms": 0.1169,
+    "ontime_n": 336883,
+    "late_n": 18392
+   },
+   "B": {
+    "late_rate_pct": 3.9567,
+    "mean_wait_ms": 0.2166,
+    "late_p99_ms": 5.3422,
+    "late_median_ms": 0.1869,
+    "ontime_n": 341218,
+    "late_n": 14057
+   },
+   "late_diff_pct": -1.2201815495039052,
+   "wait_diff_ms": -0.016584882223629596,
+   "low_spread_diff_pct": -3.135976763037018,
+   "high_spread_diff_pct": 0.695840159435221
+  },
+  {
+   "pair": "australiaeast-eastus2",
+   "source": "results/extension/australiaeast-eastus2.json",
+   "source_sha256": "aaa7b311f622c40699ae420e3c4c455e6592a2d0e91c63ee23232b98ec910c82",
+   "pad_ms": 0.234145,
+   "eval_probes": 355267,
+   "A": {
+    "late_rate_pct": 5.9468,
+    "mean_wait_ms": 0.1909,
+    "late_p99_ms": 4.6743,
+    "late_median_ms": 0.0761,
+    "ontime_n": 334140,
+    "late_n": 21127
+   },
+   "B": {
+    "late_rate_pct": 3.8751,
+    "mean_wait_ms": 0.2145,
+    "late_p99_ms": 5.7531,
+    "late_median_ms": 0.1045,
+    "ontime_n": 341500,
+    "late_n": 13767
+   },
+   "late_diff_pct": -2.071681298854101,
+   "wait_diff_ms": 0.023603085684851102,
+   "low_spread_diff_pct": -4.367407140524899,
+   "high_spread_diff_pct": 0.22405746679952454
+  },
+  {
+   "pair": "australiaeast-francecentral",
+   "source": "results/extension/australiaeast-francecentral.json",
+   "source_sha256": "9e080ca9feb38d67014e63378dd18a1bb360a1864a219dcad75dc1faa972acb8",
+   "pad_ms": 0.246959,
+   "eval_probes": 355264,
+   "A": {
+    "late_rate_pct": 6.2824,
+    "mean_wait_ms": 0.1816,
+    "late_p99_ms": 4.198,
+    "late_median_ms": 0.0689,
+    "ontime_n": 332945,
+    "late_n": 22319
+   },
+   "B": {
+    "late_rate_pct": 3.1655,
+    "mean_wait_ms": 0.2237,
+    "late_p99_ms": 5.4197,
+    "late_median_ms": 0.1093,
+    "ontime_n": 344018,
+    "late_n": 11246
+   },
+   "late_diff_pct": -3.116837056386236,
+   "wait_diff_ms": 0.04211872279206451,
+   "low_spread_diff_pct": -5.798276279420623,
+   "high_spread_diff_pct": -0.43518648838845886
+  },
+  {
+   "pair": "australiaeast-southeastasia",
+   "source": "results/extension/australiaeast-southeastasia.json",
+   "source_sha256": "dc94ccad59ae4f70152cee04561ca497917b056c6df98ae81c31fa2707c13519",
+   "pad_ms": 0.225566,
+   "eval_probes": 355278,
+   "A": {
+    "late_rate_pct": 5.1926,
+    "mean_wait_ms": 0.218,
+    "late_p99_ms": 5.8507,
+    "late_median_ms": 0.111,
+    "ontime_n": 336830,
+    "late_n": 18448
+   },
+   "B": {
+    "late_rate_pct": 3.6614,
+    "mean_wait_ms": 0.2091,
+    "late_p99_ms": 6.5699,
+    "late_median_ms": 0.2552,
+    "ontime_n": 342270,
+    "late_n": 13008
+   },
+   "late_diff_pct": -1.5311952893227279,
+   "wait_diff_ms": -0.008893268265977618,
+   "low_spread_diff_pct": -3.40859833707688,
+   "high_spread_diff_pct": 0.3462077584314258
+  },
+  {
+   "pair": "australiaeast-westus2",
+   "source": "results/extension/australiaeast-westus2.json",
+   "source_sha256": "a516ac5f68e6c5837164c067da2c051fe719da9cd008715da11b6bbc8e71dfed",
+   "pad_ms": 0.248039,
+   "eval_probes": 355269,
+   "A": {
+    "late_rate_pct": 6.0957,
+    "mean_wait_ms": 0.2088,
+    "late_p99_ms": 4.6235,
+    "late_median_ms": 0.0776,
+    "ontime_n": 333613,
+    "late_n": 21656
+   },
+   "B": {
+    "late_rate_pct": 4.0155,
+    "mean_wait_ms": 0.2246,
+    "late_p99_ms": 5.4126,
+    "late_median_ms": 0.0984,
+    "ontime_n": 341003,
+    "late_n": 14266
+   },
+   "late_diff_pct": -2.0801139418299943,
+   "wait_diff_ms": 0.015799417829869752,
+   "low_spread_diff_pct": -4.55932356053953,
+   "high_spread_diff_pct": 0.3991375476403598
+  },
+  {
+   "pair": "eastasia-australiaeast",
+   "source": "results/extension/eastasia-australiaeast.json",
+   "source_sha256": "a69ce879ef2b7627e78dbd45664c1bd719805eb99aea9fb8ebcf5d2da2d3699b",
+   "pad_ms": 0.201825,
+   "eval_probes": 354831,
+   "A": {
+    "late_rate_pct": 5.1391,
+    "mean_wait_ms": 0.2126,
+    "late_p99_ms": 5.2841,
+    "late_median_ms": 0.1308,
+    "ontime_n": 336596,
+    "late_n": 18235
+   },
+   "B": {
+    "late_rate_pct": 3.9368,
+    "mean_wait_ms": 0.1901,
+    "late_p99_ms": 5.7953,
+    "late_median_ms": 0.2436,
+    "ontime_n": 340862,
+    "late_n": 13969
+   },
+   "late_diff_pct": -1.2022624855212762,
+   "wait_diff_ms": -0.02253376581809367,
+   "low_spread_diff_pct": -3.0977865706217567,
+   "high_spread_diff_pct": 0.693293652135683
+  },
+  {
+   "pair": "eastasia-eastus2",
+   "source": "results/extension/eastasia-eastus2.json",
+   "source_sha256": "405328d13e85acd214d5f5bf90ebf672bbe617f6b1d616e7768974abe8b8dec8",
+   "pad_ms": 0.278781,
+   "eval_probes": 354823,
+   "A": {
+    "late_rate_pct": 5.8804,
+    "mean_wait_ms": 0.2402,
+    "late_p99_ms": 4.6435,
+    "late_median_ms": 0.0969,
+    "ontime_n": 333958,
+    "late_n": 20865
+   },
+   "B": {
+    "late_rate_pct": 3.7562,
+    "mean_wait_ms": 0.2547,
+    "late_p99_ms": 5.7411,
+    "late_median_ms": 0.1607,
+    "ontime_n": 341495,
+    "late_n": 13328
+   },
+   "late_diff_pct": -2.1241576786172254,
+   "wait_diff_ms": 0.014507347302739683,
+   "low_spread_diff_pct": -4.463596241538106,
+   "high_spread_diff_pct": 0.21532044416887475
+  },
+  {
+   "pair": "eastasia-francecentral",
+   "source": "results/extension/eastasia-francecentral.json",
+   "source_sha256": "517e7ad251df30121700810c29cdc07f3697a9a12aa2715528e89f22cb9ecb93",
+   "pad_ms": 0.236511,
+   "eval_probes": 354823,
+   "A": {
+    "late_rate_pct": 5.8669,
+    "mean_wait_ms": 0.2225,
+    "late_p99_ms": 4.313,
+    "late_median_ms": 0.0917,
+    "ontime_n": 334006,
+    "late_n": 20817
+   },
+   "B": {
+    "late_rate_pct": 4.2004,
+    "mean_wait_ms": 0.2123,
+    "late_p99_ms": 4.8378,
+    "late_median_ms": 0.1355,
+    "ontime_n": 339919,
+    "late_n": 14904
+   },
+   "late_diff_pct": -1.6664646880275518,
+   "wait_diff_ms": -0.010176244251359138,
+   "low_spread_diff_pct": -4.127656936075709,
+   "high_spread_diff_pct": 0.794769178738516
+  },
+  {
+   "pair": "eastasia-southeastasia",
+   "source": "results/extension/eastasia-southeastasia.json",
+   "source_sha256": "8b96700145bafb2c9bb5e6493ae0610fd250ba7603958699af2c465db9a81f14",
+   "pad_ms": 0.239568,
+   "eval_probes": 354839,
+   "A": {
+    "late_rate_pct": 5.146,
+    "mean_wait_ms": 0.2789,
+    "late_p99_ms": 5.9737,
+    "late_median_ms": 0.1641,
+    "ontime_n": 336579,
+    "late_n": 18260
+   },
+   "B": {
+    "late_rate_pct": 4.1275,
+    "mean_wait_ms": 0.2209,
+    "late_p99_ms": 6.3912,
+    "late_median_ms": 0.332,
+    "ontime_n": 340193,
+    "late_n": 14646
+   },
+   "late_diff_pct": -1.0184900757808464,
+   "wait_diff_ms": -0.05800892680060535,
+   "low_spread_diff_pct": -2.960704301560104,
+   "high_spread_diff_pct": 0.9238226756474939
+  },
+  {
+   "pair": "eastasia-westus2",
+   "source": "results/extension/eastasia-westus2.json",
+   "source_sha256": "8b8731f13bd51067c59c85657bff068a46574671773ea9754fa145f619a477aa",
+   "pad_ms": 0.271805,
+   "eval_probes": 354829,
+   "A": {
+    "late_rate_pct": 5.6145,
+    "mean_wait_ms": 0.2637,
+    "late_p99_ms": 5.2749,
+    "late_median_ms": 0.1096,
+    "ontime_n": 334907,
+    "late_n": 19922
+   },
+   "B": {
+    "late_rate_pct": 4.3658,
+    "mean_wait_ms": 0.2459,
+    "late_p99_ms": 5.8196,
+    "late_median_ms": 0.1506,
+    "ontime_n": 339338,
+    "late_n": 15491
+   },
+   "late_diff_pct": -1.2487705345391724,
+   "wait_diff_ms": -0.01785945320985603,
+   "low_spread_diff_pct": -3.51154073781811,
+   "high_spread_diff_pct": 1.0140124229204006
+  },
+  {
+   "pair": "eastus2-australiaeast",
+   "source": "results/extension/eastus2-australiaeast.json",
+   "source_sha256": "742ab30a28052251778f6cbb0167b4f607eb3b804cae8e1642567fc77692120b",
+   "pad_ms": 0.254646,
+   "eval_probes": 355219,
+   "A": {
+    "late_rate_pct": 5.1399,
+    "mean_wait_ms": 0.2162,
+    "late_p99_ms": 5.4749,
+    "late_median_ms": 0.1353,
+    "ontime_n": 336961,
+    "late_n": 18258
+   },
+   "B": {
+    "late_rate_pct": 3.3574,
+    "mean_wait_ms": 0.2462,
+    "late_p99_ms": 6.5884,
+    "late_median_ms": 0.2822,
+    "ontime_n": 343293,
+    "late_n": 11926
+   },
+   "late_diff_pct": -1.782562306633372,
+   "wait_diff_ms": 0.030036176336288335,
+   "low_spread_diff_pct": -3.61128314847137,
+   "high_spread_diff_pct": 0.04616883153443796
+  },
+  {
+   "pair": "eastus2-eastasia",
+   "source": "results/extension/eastus2-eastasia.json",
+   "source_sha256": "098d50267d1059a23180b6fe1fd5bb09cee5ba7d63baca30317196b40a62ea4e",
+   "pad_ms": 0.256563,
+   "eval_probes": 355219,
+   "A": {
+    "late_rate_pct": 5.0473,
+    "mean_wait_ms": 0.2454,
+    "late_p99_ms": 4.9998,
+    "late_median_ms": 0.1162,
+    "ontime_n": 337290,
+    "late_n": 17929
+   },
+   "B": {
+    "late_rate_pct": 3.5727,
+    "mean_wait_ms": 0.2419,
+    "late_p99_ms": 5.6026,
+    "late_median_ms": 0.2101,
+    "ontime_n": 342528,
+    "late_n": 12691
+   },
+   "late_diff_pct": -1.4745832852409362,
+   "wait_diff_ms": -0.0034995952384303673,
+   "low_spread_diff_pct": -3.282472833736839,
+   "high_spread_diff_pct": 0.33331644229740576
+  },
+  {
+   "pair": "eastus2-francecentral",
+   "source": "results/extension/eastus2-francecentral.json",
+   "source_sha256": "2997d509c5d83b62005c561dd84a6ce9835dff84e0c677d7dada7acdeff87a5b",
+   "pad_ms": 0.229114,
+   "eval_probes": 355231,
+   "A": {
+    "late_rate_pct": 5.4193,
+    "mean_wait_ms": 0.2098,
+    "late_p99_ms": 5.0621,
+    "late_median_ms": 0.0851,
+    "ontime_n": 335980,
+    "late_n": 19251
+   },
+   "B": {
+    "late_rate_pct": 4.0647,
+    "mean_wait_ms": 0.213,
+    "late_p99_ms": 5.7623,
+    "late_median_ms": 0.1133,
+    "ontime_n": 340792,
+    "late_n": 14439
+   },
+   "late_diff_pct": -1.3546115063156083,
+   "wait_diff_ms": 0.0031845861425382318,
+   "low_spread_diff_pct": -3.3730069363120445,
+   "high_spread_diff_pct": 0.6637952875601725
+  },
+  {
+   "pair": "eastus2-southeastasia",
+   "source": "results/extension/eastus2-southeastasia.json",
+   "source_sha256": "59407f5d2c6c5412b67368df3f5c79d9633eae916f4ce68dd1646a045ae07655",
+   "pad_ms": 0.290802,
+   "eval_probes": 355217,
+   "A": {
+    "late_rate_pct": 5.1512,
+    "mean_wait_ms": 0.2443,
+    "late_p99_ms": 6.3386,
+    "late_median_ms": 0.1241,
+    "ontime_n": 336919,
+    "late_n": 18298
+   },
+   "B": {
+    "late_rate_pct": 2.979,
+    "mean_wait_ms": 0.2737,
+    "late_p99_ms": 7.2025,
+    "late_median_ms": 0.3816,
+    "ontime_n": 344635,
+    "late_n": 10582
+   },
+   "late_diff_pct": -2.1721933353414955,
+   "wait_diff_ms": 0.029404486142273586,
+   "low_spread_diff_pct": -4.029029733518758,
+   "high_spread_diff_pct": -0.31530466313075056
+  },
+  {
+   "pair": "eastus2-westus2",
+   "source": "results/extension/eastus2-westus2.json",
+   "source_sha256": "0b66a5a79df2a2fd2f700e3fae1aa18da2e395ecdba3b123393c7740618f6cc1",
+   "pad_ms": 0.241642,
+   "eval_probes": 355232,
+   "A": {
+    "late_rate_pct": 5.5212,
+    "mean_wait_ms": 0.2269,
+    "late_p99_ms": 5.2846,
+    "late_median_ms": 0.0845,
+    "ontime_n": 335619,
+    "late_n": 19613
+   },
+   "B": {
+    "late_rate_pct": 4.2994,
+    "mean_wait_ms": 0.2267,
+    "late_p99_ms": 5.8205,
+    "late_median_ms": 0.1023,
+    "ontime_n": 339959,
+    "late_n": 15273
+   },
+   "late_diff_pct": -1.221736780470228,
+   "wait_diff_ms": -0.00023374874166739754,
+   "low_spread_diff_pct": -3.366231835916607,
+   "high_spread_diff_pct": 0.9227824226557444
+  },
+  {
+   "pair": "francecentral-australiaeast",
+   "source": "results/extension/francecentral-australiaeast.json",
+   "source_sha256": "e9dd3bd6d478121722ca4308a9a4ecab62b73415d01fa55bae125c80adf0c9fa",
+   "pad_ms": 0.254038,
+   "eval_probes": 355816,
+   "A": {
+    "late_rate_pct": 5.1976,
+    "mean_wait_ms": 0.1962,
+    "late_p99_ms": 5.2578,
+    "late_median_ms": 0.0993,
+    "ontime_n": 337322,
+    "late_n": 18494
+   },
+   "B": {
+    "late_rate_pct": 2.7573,
+    "mean_wait_ms": 0.2436,
+    "late_p99_ms": 6.3235,
+    "late_median_ms": 0.3268,
+    "ontime_n": 346005,
+    "late_n": 9811
+   },
+   "late_diff_pct": -2.440306225689682,
+   "wait_diff_ms": 0.04748575327978504,
+   "low_spread_diff_pct": -4.278567815187454,
+   "high_spread_diff_pct": -0.602003305116185
+  },
+  {
+   "pair": "francecentral-eastasia",
+   "source": "results/extension/francecentral-eastasia.json",
+   "source_sha256": "4dd1e762bda8f61d5275b0c2fbe29c4e0e426926b5c177d17d96a6e0e62b7cab",
+   "pad_ms": 0.254766,
+   "eval_probes": 355821,
+   "A": {
+    "late_rate_pct": 5.0832,
+    "mean_wait_ms": 0.2465,
+    "late_p99_ms": 4.8151,
+    "late_median_ms": 0.131,
+    "ontime_n": 337734,
+    "late_n": 18087
+   },
+   "B": {
+    "late_rate_pct": 3.6254,
+    "mean_wait_ms": 0.2382,
+    "late_p99_ms": 5.1929,
+    "late_median_ms": 0.2655,
+    "ontime_n": 342921,
+    "late_n": 12900
+   },
+   "late_diff_pct": -1.4577554444510028,
+   "wait_diff_ms": -0.008300088013355038,
+   "low_spread_diff_pct": -3.36164209556034,
+   "high_spread_diff_pct": 0.4463131386943373
+  },
+  {
+   "pair": "francecentral-eastus2",
+   "source": "results/extension/francecentral-eastus2.json",
+   "source_sha256": "a078bb4c9e8712d854560290b33bc8b462f0c47a4678cd29b84681d7b82996a6",
+   "pad_ms": 0.221847,
+   "eval_probes": 355832,
+   "A": {
+    "late_rate_pct": 5.5515,
+    "mean_wait_ms": 0.207,
+    "late_p99_ms": 5.1009,
+    "late_median_ms": 0.0798,
+    "ontime_n": 336078,
+    "late_n": 19754
+   },
+   "B": {
+    "late_rate_pct": 4.4591,
+    "mean_wait_ms": 0.2056,
+    "late_p99_ms": 5.5443,
+    "late_median_ms": 0.091,
+    "ontime_n": 339965,
+    "late_n": 15867
+   },
+   "late_diff_pct": -1.0923694327660245,
+   "wait_diff_ms": -0.0014375594634546724,
+   "low_spread_diff_pct": -3.265567652332268,
+   "high_spread_diff_pct": 1.0808532164235731
+  },
+  {
+   "pair": "francecentral-southeastasia",
+   "source": "results/extension/francecentral-southeastasia.json",
+   "source_sha256": "ba283464af83c11c29313251047fda2fe16b81059babc84a263d7f9cf7ab3360",
+   "pad_ms": 0.26119,
+   "eval_probes": 355825,
+   "A": {
+    "late_rate_pct": 5.141,
+    "mean_wait_ms": 0.2719,
+    "late_p99_ms": 5.9808,
+    "late_median_ms": 0.1185,
+    "ontime_n": 337532,
+    "late_n": 18293
+   },
+   "B": {
+    "late_rate_pct": 3.1743,
+    "mean_wait_ms": 0.2462,
+    "late_p99_ms": 6.6648,
+    "late_median_ms": 0.4029,
+    "ontime_n": 344530,
+    "late_n": 11295
+   },
+   "late_diff_pct": -1.9666971123445522,
+   "wait_diff_ms": -0.025724673915548394,
+   "low_spread_diff_pct": -3.904045683966772,
+   "high_spread_diff_pct": -0.029228754349182484
+  },
+  {
+   "pair": "francecentral-westus2",
+   "source": "results/extension/francecentral-westus2.json",
+   "source_sha256": "cdb3c3fd41812468cedb5c2316fc1c1e0743c47861d415d90a4577777d13bb3c",
+   "pad_ms": 0.238326,
+   "eval_probes": 355826,
+   "A": {
+    "late_rate_pct": 5.8155,
+    "mean_wait_ms": 0.2152,
+    "late_p99_ms": 4.6708,
+    "late_median_ms": 0.0774,
+    "ontime_n": 335133,
+    "late_n": 20693
+   },
+   "B": {
+    "late_rate_pct": 4.1107,
+    "mean_wait_ms": 0.2195,
+    "late_p99_ms": 5.2825,
+    "late_median_ms": 0.0993,
+    "ontime_n": 341199,
+    "late_n": 14627
+   },
+   "late_diff_pct": -1.7047658125038643,
+   "wait_diff_ms": 0.004305060372204403,
+   "low_spread_diff_pct": -4.085544064748202,
+   "high_spread_diff_pct": 0.6761997909008137
+  },
+  {
+   "pair": "southeastasia-australiaeast",
+   "source": "results/extension/southeastasia-australiaeast.json",
+   "source_sha256": "82cda92443c789a819f791958d5ffe214bca916ca8c59b2bb6fbc23e81b5897b",
+   "pad_ms": 0.238864,
+   "eval_probes": 354441,
+   "A": {
+    "late_rate_pct": 5.1907,
+    "mean_wait_ms": 0.2239,
+    "late_p99_ms": 5.6579,
+    "late_median_ms": 0.1468,
+    "ontime_n": 336043,
+    "late_n": 18398
+   },
+   "B": {
+    "late_rate_pct": 3.4674,
+    "mean_wait_ms": 0.2253,
+    "late_p99_ms": 6.584,
+    "late_median_ms": 0.3864,
+    "ontime_n": 342151,
+    "late_n": 12290
+   },
+   "late_diff_pct": -1.7232769346661359,
+   "wait_diff_ms": 0.0013321664169777068,
+   "low_spread_diff_pct": -3.640610981644595,
+   "high_spread_diff_pct": 0.19411120766513568
+  },
+  {
+   "pair": "southeastasia-eastasia",
+   "source": "results/extension/southeastasia-eastasia.json",
+   "source_sha256": "efe4f191a519a61fd9bcc53ae4aae0b20332c94d132fb7ce729b91d194808f27",
+   "pad_ms": 0.27036,
+   "eval_probes": 354446,
+   "A": {
+    "late_rate_pct": 5.3024,
+    "mean_wait_ms": 1.2081,
+    "late_p99_ms": 52.8118,
+    "late_median_ms": 0.2429,
+    "ontime_n": 335652,
+    "late_n": 18794
+   },
+   "B": {
+    "late_rate_pct": 4.9223,
+    "mean_wait_ms": 0.3828,
+    "late_p99_ms": 146.0489,
+    "late_median_ms": 0.5686,
+    "ontime_n": 336999,
+    "late_n": 17447
+   },
+   "late_diff_pct": -0.3800296801205265,
+   "wait_diff_ms": -0.8253485748181669,
+   "low_spread_diff_pct": -2.7688123504717197,
+   "high_spread_diff_pct": 2.008779948313414
+  },
+  {
+   "pair": "southeastasia-eastus2",
+   "source": "results/extension/southeastasia-eastus2.json",
+   "source_sha256": "11e0ce58bbdd6398d76d7c4b3a9ff64231e46b636e6e5bba2cd2e19fcae1756b",
+   "pad_ms": 0.313039,
+   "eval_probes": 354428,
+   "A": {
+    "late_rate_pct": 5.7425,
+    "mean_wait_ms": 0.2457,
+    "late_p99_ms": 5.5861,
+    "late_median_ms": 0.1129,
+    "ontime_n": 334075,
+    "late_n": 20353
+   },
+   "B": {
+    "late_rate_pct": 3.3378,
+    "mean_wait_ms": 0.2875,
+    "late_p99_ms": 6.7329,
+    "late_median_ms": 0.2321,
+    "ontime_n": 342598,
+    "late_n": 11830
+   },
+   "late_diff_pct": -2.404719717403817,
+   "wait_diff_ms": 0.04173587699335266,
+   "low_spread_diff_pct": -4.666674190526708,
+   "high_spread_diff_pct": -0.14276524428092552
+  },
+  {
+   "pair": "southeastasia-francecentral",
+   "source": "results/extension/southeastasia-francecentral.json",
+   "source_sha256": "b685478cc9e85718b18b1982f6d6fb12087ecd4ba9b2a790a5d3f69df19814c5",
+   "pad_ms": 0.259094,
+   "eval_probes": 354435,
+   "A": {
+    "late_rate_pct": 5.8471,
+    "mean_wait_ms": 0.2246,
+    "late_p99_ms": 5.4921,
+    "late_median_ms": 0.096,
+    "ontime_n": 333711,
+    "late_n": 20724
+   },
+   "B": {
+    "late_rate_pct": 3.6077,
+    "mean_wait_ms": 0.2342,
+    "late_p99_ms": 6.2145,
+    "late_median_ms": 0.2114,
+    "ontime_n": 341648,
+    "late_n": 12787
+   },
+   "late_diff_pct": -2.2393386657638215,
+   "wait_diff_ms": 0.00955823172655073,
+   "low_spread_diff_pct": -4.648459541812436,
+   "high_spread_diff_pct": 0.16985018198233792
+  },
+  {
+   "pair": "southeastasia-westus2",
+   "source": "results/extension/southeastasia-westus2.json",
+   "source_sha256": "eb6368ad2419349e345e242573416a5921da85d0f192e6aacfe3d0bee6afaa2e",
+   "pad_ms": 0.27358,
+   "eval_probes": 354433,
+   "A": {
+    "late_rate_pct": 5.9867,
+    "mean_wait_ms": 0.2389,
+    "late_p99_ms": 5.7661,
+    "late_median_ms": 0.0965,
+    "ontime_n": 333214,
+    "late_n": 21219
+   },
+   "B": {
+    "late_rate_pct": 3.8529,
+    "mean_wait_ms": 0.2469,
+    "late_p99_ms": 6.4822,
+    "late_median_ms": 0.1603,
+    "ontime_n": 340777,
+    "late_n": 13656
+   },
+   "late_diff_pct": -2.133830653466241,
+   "wait_diff_ms": 0.007961789384735633,
+   "low_spread_diff_pct": -4.551456398334254,
+   "high_spread_diff_pct": 0.28383601839573425
+  },
+  {
+   "pair": "westus2-australiaeast",
+   "source": "results/extension/westus2-australiaeast.json",
+   "source_sha256": "90234123c51f077c60485efbc67d65b80adf1d019a60273e7d80667a63be0f21",
+   "pad_ms": 0.216289,
+   "eval_probes": 355985,
+   "A": {
+    "late_rate_pct": 5.1668,
+    "mean_wait_ms": 0.1804,
+    "late_p99_ms": 6.214,
+    "late_median_ms": 0.079,
+    "ontime_n": 337592,
+    "late_n": 18393
+   },
+   "B": {
+    "late_rate_pct": 2.7807,
+    "mean_wait_ms": 0.2152,
+    "late_p99_ms": 8.6208,
+    "late_median_ms": 0.2999,
+    "ontime_n": 346086,
+    "late_n": 9899
+   },
+   "late_diff_pct": -2.38605559223001,
+   "wait_diff_ms": 0.034795023161088234,
+   "low_spread_diff_pct": -4.162523245296162,
+   "high_spread_diff_pct": -0.6095779585599352
+  },
+  {
+   "pair": "westus2-eastasia",
+   "source": "results/extension/westus2-eastasia.json",
+   "source_sha256": "1c2f9a77f7d96eb0baf48d36fbd9b5765e8687dcdf111dbc7294197873e54b0e",
+   "pad_ms": 0.214014,
+   "eval_probes": 355989,
+   "A": {
+    "late_rate_pct": 5.4283,
+    "mean_wait_ms": 0.2208,
+    "late_p99_ms": 4.7962,
+    "late_median_ms": 0.0989,
+    "ontime_n": 336665,
+    "late_n": 19324
+   },
+   "B": {
+    "late_rate_pct": 4.5341,
+    "mean_wait_ms": 0.1979,
+    "late_p99_ms": 5.0867,
+    "late_median_ms": 0.136,
+    "ontime_n": 339848,
+    "late_n": 16141
+   },
+   "late_diff_pct": -0.8941287511692773,
+   "wait_diff_ms": -0.02281687568155193,
+   "low_spread_diff_pct": -2.909070479507851,
+   "high_spread_diff_pct": 1.1208242974482285
+  },
+  {
+   "pair": "westus2-eastus2",
+   "source": "results/extension/westus2-eastus2.json",
+   "source_sha256": "def6c84b1fc32a4068369dc8da20c613f5b5c5d907701833fa1f219c23374121",
+   "pad_ms": 0.224532,
+   "eval_probes": 355996,
+   "A": {
+    "late_rate_pct": 5.6835,
+    "mean_wait_ms": 0.21,
+    "late_p99_ms": 4.9621,
+    "late_median_ms": 0.0737,
+    "ontime_n": 335763,
+    "late_n": 20233
+   },
+   "B": {
+    "late_rate_pct": 4.788,
+    "mean_wait_ms": 0.2101,
+    "late_p99_ms": 5.4623,
+    "late_median_ms": 0.0836,
+    "ontime_n": 338951,
+    "late_n": 17045
+   },
+   "late_diff_pct": -0.8955156799514601,
+   "wait_diff_ms": 0.00010529696962886374,
+   "low_spread_diff_pct": -3.1297576979904607,
+   "high_spread_diff_pct": 1.33880165173179
+  },
+  {
+   "pair": "westus2-francecentral",
+   "source": "results/extension/westus2-francecentral.json",
+   "source_sha256": "2dd2d3af695a1c404df60789204303d6401815c5048cd2a20035bf95a664ecf7",
+   "pad_ms": 0.211365,
+   "eval_probes": 355989,
+   "A": {
+    "late_rate_pct": 5.828,
+    "mean_wait_ms": 0.1814,
+    "late_p99_ms": 4.139,
+    "late_median_ms": 0.0667,
+    "ontime_n": 335242,
+    "late_n": 20747
+   },
+   "B": {
+    "late_rate_pct": 4.1434,
+    "mean_wait_ms": 0.1904,
+    "late_p99_ms": 4.56,
+    "late_median_ms": 0.0807,
+    "ontime_n": 341239,
+    "late_n": 14750
+   },
+   "late_diff_pct": -1.6846026141257173,
+   "wait_diff_ms": 0.008967222161358921,
+   "low_spread_diff_pct": -3.9894379055591456,
+   "high_spread_diff_pct": 0.620245626257065
+  },
+  {
+   "pair": "westus2-southeastasia",
+   "source": "results/extension/westus2-southeastasia.json",
+   "source_sha256": "768b7669f90a6854a21ceefcac1d50bef1f63a00697d25deede35ab55f754b94",
+   "pad_ms": 0.22968,
+   "eval_probes": 355986,
+   "A": {
+    "late_rate_pct": 5.1676,
+    "mean_wait_ms": 0.2143,
+    "late_p99_ms": 5.8778,
+    "late_median_ms": 0.0972,
+    "ontime_n": 337590,
+    "late_n": 18396
+   },
+   "B": {
+    "late_rate_pct": 3.4726,
+    "mean_wait_ms": 0.2142,
+    "late_p99_ms": 6.5411,
+    "late_median_ms": 0.2121,
+    "ontime_n": 343624,
+    "late_n": 12362
+   },
+   "late_diff_pct": -1.695010477940143,
+   "wait_diff_ms": -0.0001133721241846506,
+   "low_spread_diff_pct": -3.5708667610508105,
+   "high_spread_diff_pct": 0.18090903983369877
+  }
+ ],
+ "data_sha256": "3389bd2c1ecd04f9a4a836e76cdc8f58ce125a5393bf97b2397ddaaf082f6731"
+}

@@ -1,0 +1,4 @@
+# Structural numbers: paper year and license versions, not results
+2020
+2.0
+4.0

@@ -1,0 +1,10 @@
+{
+ "superseded": [
+  {
+   "record": "extension-validation.json",
+   "superseded_by": "amendment-1-validation.json",
+   "amendment": "AMENDMENT-1.md",
+   "reason": "Validator defect, not a producer defect. The first record failed only its split check, which assumed each raw hour file is strictly in send order. The raw files are not: australiaeast-eastasia has 11 of 355,288 hour 1 rows and 7 of 355,287 hour 2 rows after a later send time. The check was rewritten to use min and max send time per hour. Every other check in the first record passed (60 of 60 hashes, counts, pads, rates, P99, identities, summary) and all 6 planted corruptions were rejected. No producer code or result changed; AMENDMENT-1.md records the validator fix."
+  }
+ ]
+}

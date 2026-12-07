@@ -1,0 +1,27 @@
+{
+ "pair": "westus2-francecentral",
+ "pad_ms": 0.211365,
+ "eval_probes": 355989,
+ "A_p95": {
+  "ontime_n": 335242,
+  "late_n": 20747,
+  "late_rate_pct": 5.828,
+  "ontime_mean_slack_ms": 0.1927,
+  "mean_wait_ms": 0.1814,
+  "late_p99_ms": 4.139,
+  "late_median_ms": 0.0667
+ },
+ "B_p50pad": {
+  "ontime_n": 341239,
+  "late_n": 14750,
+  "late_rate_pct": 4.1434,
+  "ontime_mean_slack_ms": 0.1986,
+  "mean_wait_ms": 0.1904,
+  "late_p99_ms": 4.56,
+  "late_median_ms": 0.0807
+ },
+ "late_diff_pct": -1.6846026141257173,
+ "wait_diff_ms": 0.008967222161358921,
+ "mechanism_low_spread_diff_pct": -3.9894379055591456,
+ "mechanism_high_spread_diff_pct": 0.620245626257065
+}

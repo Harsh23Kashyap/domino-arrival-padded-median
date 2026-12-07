@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>Predicting request arrival in Domino: a median with a pad against the 95th percentile</title>
+  <meta name="description" content="An independent study of Domino's arrival-time prediction on the authors' released Azure trace.">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <main id="main">
+    <div class="board">
+      <section class="lead" aria-labelledby="question">
+        <p class="kicker">An independent study of Domino (Yan, Yang and Wong, CoNEXT 2020)</p>
+        <h1 id="question" class="tick">Can a padded median predict when a request reaches each datacenter better than Domino's 95th percentile?</h1>
+        <p class="paper-said">Domino lets a client pick a future timestamp so each replica can order a request before it arrives. The paper predicts that arrival time from recent probes, using the 95th percentile of the timestamp offset over a 1 s window, and reports how often requests then arrive on time on a six-datacenter Azure trace.</p>
+        <div class="finding">
+          <h2 class="tick">What we found on 30 ordered pairs of the released trace, one evaluation hour each</h2>
+          <p class="big"><span class="num">27</span> of <span class="num">30</span> pairs had fewer late arrivals with B, the median offset plus a fitted pad, than with A, the paper's 95th percentile predictor, by more than 1 point.</p>
+          <p>No pair was worse by more than 1 point; 3 of 30 were within 1 point. Mean hold time stayed within 0.05 ms of A on 28 of 30 pairs, so B did not win by waiting longer.</p>
+          <p class="control"><strong>Control.</strong> A on its own setting gave 93.72% to 94.95% on time across the 30 pairs; the paper reports 93.86% to 94.86% over 24 hours.</p>
+        </div>
+      </section>
+
+      <section class="app-panel" aria-labelledby="app-title">
+        <h2 id="app-title" class="tick">Evidence log for one pair</h2>
+        <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+        <div id="error" hidden>
+          <p>The saved results could not be loaded, so the evidence log is empty. The text on this page does not depend on it.</p>
+          <button id="retry" type="button">Retry</button>
+        </div>
+        <div id="app" hidden>
+          <div class="pickers">
+            <label for="pair">Pair (sender to receiver)
+              <select id="pair"></select>
+            </label>
+            <label for="compare">Compare with
+              <select id="compare"></select>
+            </label>
+          </div>
+          <div id="evidence" class="scroll-region" role="region" aria-label="Evidence for the selected pairs" tabindex="0"></div>
+          <p id="readout" class="readout"></p>
+          <div class="actions">
+            <button id="export" type="button">Export this record</button>
+            <span class="hint">JSON with the data hash and claim ids; <code>website/tools/check_export.py</code> checks it against the results files.</span>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="chart-section" aria-labelledby="chart-title">
+      <h2 id="chart-title" class="tick">Late rate per pair on the evaluation hour, A against B</h2>
+      <p class="legend"><span class="key key-a" aria-hidden="true"></span>A, the paper's 95th percentile predictor <span class="key key-b" aria-hidden="true"></span>B, median plus pad. Rows sorted by B minus A; the selected pair is outlined.</p>
+      <div class="motion-row">
+        <button id="play" type="button">Step through pairs</button>
+        <button id="pause" type="button">Pause</button>
+        <span id="playstate" aria-live="polite">paused</span>
+      </div>
+      <div id="chart" class="scroll-region" role="region" aria-label="Late rate per pair chart" tabindex="0"></div>
+    </section>
+
+    <section class="half" aria-labelledby="paper-title">
+      <h2 id="paper-title" class="tick">The paper: Domino's arrival-time prediction</h2>
+      <p>Domino is a replication protocol for wide-area deployments. A client stamps each request with the time it expects the request to reach every replica. If the prediction holds, replicas can agree on an order without an extra round. A request that arrives after its predicted time is late; one that arrives early waits until that time, and we call the wait hold time.</p>
+      <p>The method, in plain terms: each datacenter sends a probe to every other one, and the receiver returns its own clock. The receiver's clock minus the send time gives a timestamp offset that folds one-way delay and clock skew together. Domino takes the 95th percentile of the offsets from probes received in the last 1 s before a send and adds it to the send time. The paper compares this with a half round-trip predictor and reports on-time rates and lateness percentiles.</p>
+      <h3>Reproduction on one hour of westus2 to francecentral</h3>
+      <p>The offset predictor reproduced on one hour of westus2 to francecentral: 94.12% on time and P99 4.29 ms against 4.36 ms reported.</p>
+      <p>The half-RTT P99 on the same hour was 0.95 ms against 4.89 ms reported, a difference in setup (one hour against 24 hours) that we did not explain.</p>
+    </section>
+
+    <section class="half" aria-labelledby="ours-title">
+      <h2 id="ours-title" class="tick">Our extension: median plus a fitted pad, 30 pairs, one evaluation hour</h2>
+      <p>B replaces the 95th percentile with the median offset over the same 1 s window and adds a constant pad. The pad is fitted on a separate calibration hour as the smallest one whose mean hold time reaches A's on that hour. Evaluation used 30 ordered pairs, one calibration hour and one evaluation hour each, 10,657,864 evaluation probes in total.</p>
+      <ul class="facts">
+        <li>All 30 of 30 differences were negative; two-sided sign test p = 1.9e-9.</li>
+        <li>Median difference, B minus A: minus 1.69 points (range minus 3.12 to minus 0.38).</li>
+        <li>Late rate per pair: A 5.05% to 6.28% (median 5.42%), B 2.76% to 4.92% (median 3.86%).</li>
+        <li>The fitted pad was 0.20 ms to 0.31 ms (median 0.24 ms).</li>
+      </ul>
+      <h3>Where the gain came from: low-spread and high-spread windows</h3>
+      <p>In low-spread windows B's late rate was lower by a median of 3.63 points; in high-spread windows it was higher by a median of 0.37 points and worse on 24 of 30 pairs.</p>
+      <h3>The cost: P99 lateness of the probes that were late</h3>
+      <p>P99 lateness of late arrivals was higher for B than for A on 30 of 30 pairs (median 5.81 ms against 5.27 ms). B has fewer late probes, but the ones that are late are later, and a protocol that waits for stragglers pays for that tail.</p>
+    </section>
+
+    <section class="more" aria-label="Methods, evidence and sources">
+      <details>
+        <summary>Methods and limits</summary>
+        <p>Both predictors read the same probes from the authors' released Azure trace. The first hour of each pair fits B's pad; the second hour is scored. A probe is late when it arrives after its predicted time. Hold time is the predicted time minus the actual arrival, floored at zero, averaged over every predicted probe.</p>
+        <p>Limits: one calibration hour and one evaluation hour per pair from one day of one trace; the pad is refitted per pair. The endpoint is late rate at matched mean hold time, not commit latency in a running Domino deployment. Our window is ordered by send time, while upstream code advances its window in row order; how often the two differ was not measured. Novelty of the padded median was not searched, and the paper was read in part.</p>
+      </details>
+      <details>
+        <summary>Evidence and validation</summary>
+        <p>An independent validator recomputed 30 of 30 pairs from raw files, matched 60 of 60 file hashes and rejected 6 of 6 planted corruptions.</p>
+        <p>A clean rerun matched the first run on 32 field paths over 30 pair files plus the summary, with 0 differences.</p>
+        <p>Labels: the run is actual local execution, the validator is a separately implemented local validation, and the rerun is a clean rerun. The first validation record failed one check that wrongly assumed send-ordered files; a written amendment fixed the validator only and the first record is kept.</p>
+      </details>
+      <details>
+        <summary>Sources and licenses</summary>
+        <ul>
+          <li>Paper: Domino, by Yan, Yang and Wong, CoNEXT 2020, <a href="https://cs.uwaterloo.ca/~bernard/2020-domino-conext.pdf">author copy</a>.</li>
+          <li>Code: <a href="https://github.com/xnyan/domino">github.com/xnyan/domino</a>, Apache License 2.0; our scripts reimplement the trace analysis.</li>
+          <li>Data: the authors' released Azure globe probe trace, hosted at the University of Waterloo; no license stated.</li>
+          <li>Design review method: Unslop by Damir Sokolovsky, CC BY 4.0.</li>
+        </ul>
+      </details>
+    </section>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of Domino (CoNEXT 2020); not affiliated with or endorsed by its authors.</p>
+  </footer>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

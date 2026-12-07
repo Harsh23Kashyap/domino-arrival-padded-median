@@ -1,0 +1,27 @@
+{
+ "pair": "southeastasia-eastus2",
+ "pad_ms": 0.313039,
+ "eval_probes": 354428,
+ "A_p95": {
+  "ontime_n": 334075,
+  "late_n": 20353,
+  "late_rate_pct": 5.7425,
+  "ontime_mean_slack_ms": 0.2607,
+  "mean_wait_ms": 0.2457,
+  "late_p99_ms": 5.5861,
+  "late_median_ms": 0.1129
+ },
+ "B_p50pad": {
+  "ontime_n": 342598,
+  "late_n": 11830,
+  "late_rate_pct": 3.3378,
+  "ontime_mean_slack_ms": 0.2974,
+  "mean_wait_ms": 0.2875,
+  "late_p99_ms": 6.7329,
+  "late_median_ms": 0.2321
+ },
+ "late_diff_pct": -2.404719717403817,
+ "wait_diff_ms": 0.04173587699335266,
+ "mechanism_low_spread_diff_pct": -4.666674190526708,
+ "mechanism_high_spread_diff_pct": -0.14276524428092552
+}

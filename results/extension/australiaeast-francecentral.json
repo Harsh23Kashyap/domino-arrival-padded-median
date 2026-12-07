@@ -1,0 +1,27 @@
+{
+ "pair": "australiaeast-francecentral",
+ "pad_ms": 0.246959,
+ "eval_probes": 355264,
+ "A_p95": {
+  "ontime_n": 332945,
+  "late_n": 22319,
+  "late_rate_pct": 6.2824,
+  "ontime_mean_slack_ms": 0.1937,
+  "mean_wait_ms": 0.1816,
+  "late_p99_ms": 4.198,
+  "late_median_ms": 0.0689
+ },
+ "B_p50pad": {
+  "ontime_n": 344018,
+  "late_n": 11246,
+  "late_rate_pct": 3.1655,
+  "ontime_mean_slack_ms": 0.231,
+  "mean_wait_ms": 0.2237,
+  "late_p99_ms": 5.4197,
+  "late_median_ms": 0.1093
+ },
+ "late_diff_pct": -3.116837056386236,
+ "wait_diff_ms": 0.04211872279206451,
+ "mechanism_low_spread_diff_pct": -5.798276279420623,
+ "mechanism_high_spread_diff_pct": -0.43518648838845886
+}

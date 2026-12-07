@@ -1,0 +1,27 @@
+{
+ "pair": "australiaeast-southeastasia",
+ "pad_ms": 0.225566,
+ "eval_probes": 355278,
+ "A_p95": {
+  "ontime_n": 336830,
+  "late_n": 18448,
+  "late_rate_pct": 5.1926,
+  "ontime_mean_slack_ms": 0.2299,
+  "mean_wait_ms": 0.218,
+  "late_p99_ms": 5.8507,
+  "late_median_ms": 0.111
+ },
+ "B_p50pad": {
+  "ontime_n": 342270,
+  "late_n": 13008,
+  "late_rate_pct": 3.6614,
+  "ontime_mean_slack_ms": 0.2171,
+  "mean_wait_ms": 0.2091,
+  "late_p99_ms": 6.5699,
+  "late_median_ms": 0.2552
+ },
+ "late_diff_pct": -1.5311952893227279,
+ "wait_diff_ms": -0.008893268265977618,
+ "mechanism_low_spread_diff_pct": -3.40859833707688,
+ "mechanism_high_spread_diff_pct": 0.3462077584314258
+}

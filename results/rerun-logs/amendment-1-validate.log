@@ -1,0 +1,64 @@
+australiaeast-eastasia 234705 -1.2202
+australiaeast-eastus2 234145 -2.0717
+australiaeast-francecentral 246959 -3.1168
+australiaeast-southeastasia 225566 -1.5312
+australiaeast-westus2 248039 -2.0801
+eastasia-australiaeast 201825 -1.2023
+eastasia-eastus2 278781 -2.1242
+eastasia-francecentral 236511 -1.6665
+eastasia-southeastasia 239568 -1.0185
+eastasia-westus2 271805 -1.2488
+eastus2-australiaeast 254646 -1.7826
+eastus2-eastasia 256563 -1.4746
+eastus2-francecentral 229114 -1.3546
+eastus2-southeastasia 290802 -2.1722
+eastus2-westus2 241642 -1.2217
+francecentral-australiaeast 254038 -2.4403
+francecentral-eastasia 254766 -1.4578
+francecentral-eastus2 221847 -1.0924
+francecentral-southeastasia 261190 -1.9667
+francecentral-westus2 238326 -1.7048
+southeastasia-australiaeast 238864 -1.7233
+southeastasia-eastasia 270360 -0.38
+southeastasia-eastus2 313039 -2.4047
+southeastasia-francecentral 259094 -2.2393
+southeastasia-westus2 273580 -2.1338
+westus2-australiaeast 216289 -2.3861
+westus2-eastasia 214014 -0.8941
+westus2-eastus2 224532 -0.8955
+westus2-francecentral 211365 -1.6846
+westus2-southeastasia 229680 -1.695
+{
+ "passed": true,
+ "recomputed": {
+  "primary_endpoint": 27,
+  "primary_endpoint_definition": "pairs with B minus A late rate below minus 1 point on the evaluation hour",
+  "pairs": 30,
+  "threshold_pairs": 21,
+  "wins_below_minus1": 27,
+  "losses_above_plus1": 0,
+  "ties_within_1": 3,
+  "late_diff_median_pct": -1.6898065460329306,
+  "wait_diff_median_ms": 0.0007187316933032761,
+  "sign_test_p_two_sided": 1.862645149230957e-09,
+  "pairs_wait_within_0p05ms": 28
+ }
+}
+PASS cohort file sha256 matches manifest: 60 of 60 files match
+PASS progress.jsonl lists each pair once: 30 lines, 30 unique
+PASS split: hour 1 calibration strictly before hour 2 evaluation, each under 1 h, at least 300,000 probes: 30 of 30 pairs
+PASS note: out-of-order send times in raw files (window uses send time, so order does not change predictions): 1846 of 21318949 rows follow a later send time
+PASS pair membership equals 30 ordered pairs of 6 datacenters: 30 records, 30 expected
+PASS probe counts (eval probes, on time, late) match raw recomputation exactly: all match
+PASS fitted pad (integer ns) matches independent fit on calibration hour: all match
+PASS rates, hold times, P99 lateness, differences, mechanism split match recomputation: all match
+PASS identities: on time + late = probes, rate = late/probes, diff = B minus A: all hold
+PASS summary.json counts recomputed from per-pair records: all match
+PASS summary.json counts recomputed from raw data: all match
+REJECTED reorder: swap the results of two pairs
+REJECTED score change: one more late probe for B on one pair
+REJECTED score change: late-rate difference lowered by 0.01 point
+REJECTED membership change: drop one pair
+REJECTED label flip: swap A and B on one pair
+REJECTED summary count change: wins plus one
+exit=0

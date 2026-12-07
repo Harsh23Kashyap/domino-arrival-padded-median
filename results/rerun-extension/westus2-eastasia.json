@@ -1,0 +1,27 @@
+{
+ "pair": "westus2-eastasia",
+ "pad_ms": 0.214014,
+ "eval_probes": 355989,
+ "A_p95": {
+  "ontime_n": 336665,
+  "late_n": 19324,
+  "late_rate_pct": 5.4283,
+  "ontime_mean_slack_ms": 0.2334,
+  "mean_wait_ms": 0.2208,
+  "late_p99_ms": 4.7962,
+  "late_median_ms": 0.0989
+ },
+ "B_p50pad": {
+  "ontime_n": 339848,
+  "late_n": 16141,
+  "late_rate_pct": 4.5341,
+  "ontime_mean_slack_ms": 0.2073,
+  "mean_wait_ms": 0.1979,
+  "late_p99_ms": 5.0867,
+  "late_median_ms": 0.136
+ },
+ "late_diff_pct": -0.8941287511692773,
+ "wait_diff_ms": -0.02281687568155193,
+ "mechanism_low_spread_diff_pct": -2.909070479507851,
+ "mechanism_high_spread_diff_pct": 1.1208242974482285
+}

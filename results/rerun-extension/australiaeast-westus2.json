@@ -1,0 +1,27 @@
+{
+ "pair": "australiaeast-westus2",
+ "pad_ms": 0.248039,
+ "eval_probes": 355269,
+ "A_p95": {
+  "ontime_n": 333613,
+  "late_n": 21656,
+  "late_rate_pct": 6.0957,
+  "ontime_mean_slack_ms": 0.2223,
+  "mean_wait_ms": 0.2088,
+  "late_p99_ms": 4.6235,
+  "late_median_ms": 0.0776
+ },
+ "B_p50pad": {
+  "ontime_n": 341003,
+  "late_n": 14266,
+  "late_rate_pct": 4.0155,
+  "ontime_mean_slack_ms": 0.234,
+  "mean_wait_ms": 0.2246,
+  "late_p99_ms": 5.4126,
+  "late_median_ms": 0.0984
+ },
+ "late_diff_pct": -2.0801139418299943,
+ "wait_diff_ms": 0.015799417829869752,
+ "mechanism_low_spread_diff_pct": -4.55932356053953,
+ "mechanism_high_spread_diff_pct": 0.3991375476403598
+}
