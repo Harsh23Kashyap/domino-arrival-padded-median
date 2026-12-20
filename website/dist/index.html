@@ -16,7 +16,8 @@
     <div class="board">
       <section class="lead" aria-labelledby="question">
         <p class="kicker">An independent study of Domino (Yan, Yang and Wong, CoNEXT 2020)</p>
-        <h1 id="question" class="tick">Can a padded median predict when a request reaches each datacenter better than Domino's 95th percentile?</h1>
+        <h1 id="question" class="tick">Predicting arrival times across datacenters</h1>
+<details class="study-question"><summary>Read the full question</summary><p>Can a padded median predict when a request reaches each datacenter better than Domino's 95th percentile?</p></details>
         <p class="paper-said">Domino lets a client pick a future timestamp so each replica can order a request before it arrives. The paper predicts that arrival time from recent probes, using the 95th percentile of the timestamp offset over a 1 s window, and reports how often requests then arrive on time on a six-datacenter Azure trace.</p>
         <div class="finding">
           <h2 class="tick">What we found on 30 ordered pairs of the released trace, one evaluation hour each</h2>
