@@ -115,7 +115,10 @@ $("#export").addEventListener("click", () => {
   const q = byName(compareSel.value);
   downloadJson(`domino-arrival-${p.pair}.json`, { selected: p, compared: q, verdict: verdict(p) }, data, CLAIM_IDS);
 });
-const syncMotion = () => { $("#play").hidden = reducedMotion.matches; $("#pause").hidden = reducedMotion.matches; };
+const syncMotion = () => {
+  $("#play").hidden = $("#pause").hidden = reducedMotion.matches;
+  if (reducedMotion.matches) playback?.pause();
+};
 reducedMotion.addEventListener("change", syncMotion);
 syncMotion();
 

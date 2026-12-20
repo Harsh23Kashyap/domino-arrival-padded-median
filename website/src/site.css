@@ -77,7 +77,7 @@ td { font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: 
 #chart { background: var(--surface); border: 1px solid var(--hair); border-radius: 8px; padding: 12px; }
 #chart svg { display: block; max-width: none; height: auto; }
 #chart .grid { stroke: var(--hair); }
-#chart .axis, #chart .name { font-family: var(--mono); font-size: 11px; fill: var(--ink-3); }
+#chart .axis, #chart .name { font-family: var(--mono); font-size: 12px; fill: var(--ink-3); }
 #chart .band { fill: transparent; }
 #chart .sel .band { fill: none; stroke: var(--ink); stroke-width: 1.5; }
 #chart .sel .name { fill: var(--ink); }
