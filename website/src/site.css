@@ -100,3 +100,9 @@ footer p { margin: 0 0 4px; }
 /* Unslop pass: no automatic hyphen breaks in running copy; pair names never truncate in the pickers. */
 p, li, dd, td, th { hyphens: manual; }
 .pickers { grid-template-columns: minmax(0, 1fr); }
+
+@media (max-width: 480px) {
+  .pickers label:has(> select) { display: block; min-width: 0; max-width: 100%; overflow: clip; }
+  .pickers select { width: 100%; min-width: 0; min-height: 1.65em; }
+  .pickers select:focus-visible { outline-offset: -3px; }
+}
